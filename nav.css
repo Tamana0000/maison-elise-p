@@ -1,0 +1,58 @@
+/* Maison Élise - Navigation */
+
+/* Navigation Menu */
+header nav {
+display: flex;
+align-items: center;
+gap: 35px;
+}
+
+/* Navigation Links */
+header nav a {
+color: var(--gold-on-dark);
+font-size: 12px;
+letter-spacing: 2px;
+text-transform: uppercase;
+transition: color 0.3s ease;
+padding-bottom: 5px;
+}
+
+/* Hover Effect */
+header nav a:hover {
+color: #E0C77A;
+}
+
+/* Active and Keyboard Focus */
+header nav a:focus-visible {
+color: #E0C77A;
+outline: 2px solid #E0C77A;
+outline-offset: 5px;
+}
+
+/* Tablet and Mobile */
+@media (max-width: 768px) {
+header {
+flex-direction: column;
+gap: 20px;
+}
+
+header nav {
+justify-content: center;
+flex-wrap: wrap;
+gap: 18px;
+}
+
+header nav a {
+font-size: 11px;
+}
+}
+
+@media (max-width: 480px) {
+.logo {
+font-size: 24px;
+}
+
+header nav {
+gap: 12px;
+}
+}
